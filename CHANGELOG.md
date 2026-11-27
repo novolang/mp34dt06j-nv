@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 — 2026-11-27
+
+`examples/record.nv` says in a comment why the `push` calls that fill the recording drop their `Result`: 125 reads of at most 128 samples fit the buffer.  No signature of the package changed.
+
 ## 0.1.1 — 2026-11-12
 
 Moves off its stand-ins onto devices-nv 0.4.0 and embedded-hal-nv 0.4.0. The release depends on both.

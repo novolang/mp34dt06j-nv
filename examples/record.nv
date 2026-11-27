@@ -137,6 +137,7 @@ fn main() [hw, mutate]
         for _c in 0..125
             let n = mic.mic_read(var buf, 128)
             if n > 0
+                // 125 reads of at most 128 samples fit the 16000 the recording holds.
                 for i in 0..n
                     let _ = rec.push(buf[i] as i16)
         if rec.len() == 16000
